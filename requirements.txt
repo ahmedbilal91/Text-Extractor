@@ -1,0 +1,31 @@
+# QuickOCR Dependencies
+# Python 3.12
+
+# System tray
+pystray>=0.19.5
+Pillow>=10.0.0
+
+# Configuration
+# No external dependencies needed for config.py
+
+# Logging
+# No external dependencies needed for logging
+
+# Hotkey listening (for future implementation)
+keyboard>=0.13.5
+# or
+# pynput>=1.7.6
+
+# Screen capture (for future implementation)
+mss>=9.0.1
+
+# OCR (for future implementation)
+pytesseract>=0.3.10
+
+# Clipboard (for future implementation)
+pyperclip>=1.8.2
+
+# GUI for region selector (for future implementation)
+# tkinter is included with Python
+# or
+# PyQt5>=5.15.9
